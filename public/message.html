@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>在线留言 - 占仕伯艺术漆</title>
+    <link rel="stylesheet" href="/css/custom.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav">
+        <strong>占仕伯艺术漆</strong>
+        <nav>
+          <a href="/index.html">首页</a><a href="/about.html">关于</a><a href="/products.html">产品中心</a><a href="/cases.html">案例</a><a href="/process.html">施工工艺</a><a href="/franchise.html">招商加盟</a><a href="/contact.html">联系</a><a href="/message.html">在线留言</a>
+        </nav>
+      </div>
+    </header>
+    <main class="container">
+      <section class="section">
+        <h2>在线留言</h2>
+        <p style="margin-bottom: 12px;">填写需求，我们会在 1 个工作日内联系你。</p>
+        <form id="messageForm">
+          <input name="name" type="text" placeholder="姓名" required />
+          <input name="phone" type="tel" placeholder="联系电话" required />
+          <input name="city" type="text" placeholder="城市/项目地址" />
+          <textarea name="demand" rows="5" placeholder="请描述你的项目需求" required></textarea>
+          <button id="submitMessageBtn" type="submit">提交留言</button>
+        </form>
+        <p id="messageStatus" class="form-status">提交后将写入官网留言系统。</p>
+      </section>
+    </main>
+    <footer><div class="container">© 占仕伯艺术漆</div></footer>
+    <script src="/js/generated-images.js"></script>
+    <script src="/js/api.js"></script>
+    <script src="/js/main.js"></script>
+    <script>
+      const form = document.getElementById('messageForm');
+      const statusEl = document.getElementById('messageStatus');
+      const submitBtn = document.getElementById('submitMessageBtn');
+
+      form.addEventListener('submit', async (event) => {
+        event.preventDefault();
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = '提交中...';
+        statusEl.className = 'form-status';
+        statusEl.textContent = '正在提交，请稍候...';
+
+        try {
+          const formData = new FormData(form);
+          await window.websiteApi.submitMessage({
+            name: String(formData.get('name') || '').trim(),
+            phone: String(formData.get('phone') || '').trim(),
+            city: String(formData.get('city') || '').trim(),
+            demand: String(formData.get('demand') || '').trim()
+          });
+
+          form.reset();
+          statusEl.className = 'form-status success';
+          statusEl.textContent = '留言提交成功，我们会尽快联系你。';
+        } catch (error) {
+          statusEl.className = 'form-status error';
+          statusEl.textContent = `提交失败：${error.message || '请稍后重试'}`;
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = '提交留言';
+        }
+      });
+    </script>
+  </body>
+</html>

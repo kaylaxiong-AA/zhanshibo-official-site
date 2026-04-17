@@ -1,0 +1,20 @@
+{
+  "name": "zhan-shi-bo-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "占仕伯艺术漆官网（静态前端 + Express API）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "generate:media": "tsx .cursor/skills/ai-media-generator/deploy.ts",
+    "deploy": "echo \"Deploy command placeholder\""
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.6"
+  }
+}

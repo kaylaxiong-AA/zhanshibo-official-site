@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b2230"/>
+      <stop offset="55%" stop-color="#2d3344"/>
+      <stop offset="100%" stop-color="#5f4e35"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d4b37f" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#d4b37f" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#d4b37f" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1536" height="1024" fill="url(#bg)"/>
+  <circle cx="1280" cy="220" r="260" fill="#ffffff" opacity="0.05"/>
+  <circle cx="280" cy="860" r="300" fill="#ffffff" opacity="0.04"/>
+  <rect x="120" y="220" width="1296" height="2" fill="url(#line)"/>
+  <rect x="120" y="780" width="1296" height="2" fill="url(#line)"/>
+
+  <text x="120" y="510" fill="#f5f7fb" font-size="72" font-family="Microsoft YaHei, Arial, sans-serif" font-weight="700">
+    `Õ/z/
+  </text>
+  <text x="120" y="580" fill="#d6dbe7" font-size="34" font-family="Microsoft YaHei, Arial, sans-serif">
+    Premium Decorative Coating Visual Placeholder
+  </text>
+</svg>

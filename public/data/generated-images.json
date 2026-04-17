@@ -1,0 +1,62 @@
+{
+  "generatedAt": "2026-04-17T07:40:37.397Z",
+  "imageDir": "./public/images/generated",
+  "images": [
+    {
+      "key": "homeHero",
+      "desc": "premium artistic wall paint showroom, elegant architecture, cinematic lighting",
+      "path": "public\\images\\generated\\home-hero.jpg",
+      "url": "/images/generated/home-hero.jpg",
+      "missing": false
+    },
+    {
+      "key": "aboutBrand",
+      "desc": "close-up artistic coating texture wall, luxury neutral tones, soft daylight",
+      "path": "public\\images\\generated\\about-brand.jpg",
+      "url": "/images/generated/about-brand.jpg",
+      "missing": false
+    },
+    {
+      "key": "productCenter",
+      "desc": "interior product showcase wall paint samples, modern minimal exhibition",
+      "path": "public\\images\\generated\\product-center.jpg",
+      "url": "/images/generated/product-center.jpg",
+      "missing": false
+    },
+    {
+      "key": "caseResidential",
+      "desc": "high-end residential living room with artistic coating wall effect",
+      "path": "public\\images\\generated\\case-residential.jpg",
+      "url": "/images/generated/case-residential.jpg",
+      "missing": false
+    },
+    {
+      "key": "caseCommercial",
+      "desc": "commercial space lobby with textured artistic paint surfaces",
+      "path": "public\\images\\generated\\case-commercial.jpg",
+      "url": "/images/generated/case-commercial.jpg",
+      "missing": false
+    },
+    {
+      "key": "constructionProcess",
+      "desc": "professional painter applying eco-friendly artistic wall coating",
+      "path": "public\\images\\generated\\construction-process.jpg",
+      "url": "/images/generated/construction-process.jpg",
+      "missing": false
+    },
+    {
+      "key": "joinPartner",
+      "desc": "business partnership handshake in premium interior design studio",
+      "path": "public\\images\\generated\\join-partner.jpg",
+      "url": "/images/generated/join-partner.jpg",
+      "missing": false
+    },
+    {
+      "key": "contactPage",
+      "desc": "modern customer service desk in design brand showroom",
+      "path": "public\\images\\generated\\contact-page.jpg",
+      "url": "/images/generated/contact-page.jpg",
+      "missing": false
+    }
+  ]
+}

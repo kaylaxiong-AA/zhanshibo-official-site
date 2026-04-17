@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Generated Images Binding Example</title>
+    <style>
+      body { font-family: Arial, sans-serif; margin: 24px; }
+      .hero {
+        width: 100%;
+        height: 280px;
+        border-radius: 12px;
+        background-size: cover;
+        background-position: center;
+        margin-bottom: 16px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+        gap: 16px;
+      }
+      .card img {
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+        border-radius: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>官网图片自动绑定示例</h1>
+    <div class="hero" data-bg-image-key="homeHero"></div>
+
+    <div class="grid">
+      <div class="card"><img data-image-key="productCenter" alt="产品中心" /></div>
+      <div class="card"><img data-image-key="caseResidential" alt="住宅案例" /></div>
+      <div class="card"><img data-image-key="caseCommercial" alt="商业案例" /></div>
+      <div class="card"><img data-image-key="constructionProcess" alt="施工工艺" /></div>
+    </div>
+
+    <script src="/js/generated-images.js"></script>
+    <script>
+      window.loadGeneratedImages();
+    </script>
+  </body>
+</html>

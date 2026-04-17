@@ -1,0 +1,191 @@
+{
+  "task": "首页和案例页更新",
+  "mode": "all",
+  "page": "all",
+  "prefer": "local",
+  "recursive": true,
+  "timestamp": "2026-04-17T13:42:05.240Z",
+  "inputs": {
+    "assetFiles": [],
+    "assetDirs": [
+      "C:\\Users\\84891\\cursor软件开发\\占仕伯公司官网\\占仕伯\\media"
+    ],
+    "mappingFile": "C:\\Users\\84891\\cursor软件开发\\占仕伯公司官网\\占仕伯\\media\\videos\\mapping.json"
+  },
+  "scanSummary": {
+    "imagesFound": 0,
+    "videosFound": 6,
+    "ignoredFiles": [
+      {
+        "path": "C:\\Users\\84891\\cursor软件开发\\占仕伯公司官网\\占仕伯\\media\\videos\\mapping.json",
+        "reason": "E_UNSUPPORTED_FORMAT"
+      },
+      {
+        "path": "C:\\Users\\84891\\cursor软件开发\\占仕伯公司官网\\占仕伯\\media\\videos\\README.md",
+        "reason": "E_UNSUPPORTED_FORMAT"
+      }
+    ]
+  },
+  "slotPlan": [
+    {
+      "key": "homeHero",
+      "mediaType": "image",
+      "assigned": false,
+      "reason": "no-local-candidate",
+      "outputPath": "public\\images\\generated\\home-hero.png",
+      "outputUrl": "/images/generated/home-hero.png",
+      "errorCode": "E_SLOT_UNASSIGNED"
+    },
+    {
+      "key": "aboutBrand",
+      "mediaType": "image",
+      "assigned": false,
+      "reason": "no-local-candidate",
+      "outputPath": "public\\images\\generated\\about-brand.png",
+      "outputUrl": "/images/generated/about-brand.png",
+      "errorCode": "E_SLOT_UNASSIGNED"
+    },
+    {
+      "key": "productCenter",
+      "mediaType": "image",
+      "assigned": false,
+      "reason": "no-local-candidate",
+      "outputPath": "public\\images\\generated\\product-center.png",
+      "outputUrl": "/images/generated/product-center.png",
+      "errorCode": "E_SLOT_UNASSIGNED"
+    },
+    {
+      "key": "caseResidential",
+      "mediaType": "image",
+      "assigned": false,
+      "reason": "no-local-candidate",
+      "outputPath": "public\\images\\generated\\case-residential.png",
+      "outputUrl": "/images/generated/case-residential.png",
+      "errorCode": "E_SLOT_UNASSIGNED"
+    },
+    {
+      "key": "caseCommercial",
+      "mediaType": "image",
+      "assigned": false,
+      "reason": "no-local-candidate",
+      "outputPath": "public\\images\\generated\\case-commercial.png",
+      "outputUrl": "/images/generated/case-commercial.png",
+      "errorCode": "E_SLOT_UNASSIGNED"
+    },
+    {
+      "key": "constructionProcess",
+      "mediaType": "image",
+      "assigned": false,
+      "reason": "no-local-candidate",
+      "outputPath": "public\\images\\generated\\construction-process.png",
+      "outputUrl": "/images/generated/construction-process.png",
+      "errorCode": "E_SLOT_UNASSIGNED"
+    },
+    {
+      "key": "joinPartner",
+      "mediaType": "image",
+      "assigned": false,
+      "reason": "no-local-candidate",
+      "outputPath": "public\\images\\generated\\join-partner.png",
+      "outputUrl": "/images/generated/join-partner.png",
+      "errorCode": "E_SLOT_UNASSIGNED"
+    },
+    {
+      "key": "contactPage",
+      "mediaType": "image",
+      "assigned": false,
+      "reason": "no-local-candidate",
+      "outputPath": "public\\images\\generated\\contact-page.png",
+      "outputUrl": "/images/generated/contact-page.png",
+      "errorCode": "E_SLOT_UNASSIGNED"
+    },
+    {
+      "key": "brandStory",
+      "mediaType": "video",
+      "assigned": true,
+      "sourceType": "local",
+      "sourcePath": "C:\\Users\\84891\\cursor软件开发\\占仕伯公司官网\\占仕伯\\media\\videos\\多功能焕新漆.mp4",
+      "reason": "mapping-file",
+      "outputPath": "public\\videos\\generated\\brand-story.mp4",
+      "outputUrl": "/videos/generated/brand-story.mp4"
+    },
+    {
+      "key": "caseShowcase",
+      "mediaType": "video",
+      "assigned": true,
+      "sourceType": "local",
+      "sourcePath": "C:\\Users\\84891\\cursor软件开发\\占仕伯公司官网\\占仕伯\\media\\videos\\微水泥全屋一体案例视频.mp4",
+      "reason": "mapping-file",
+      "outputPath": "public\\videos\\generated\\case-showcase.mp4",
+      "outputUrl": "/videos/generated/case-showcase.mp4"
+    },
+    {
+      "key": "constructionDemo",
+      "mediaType": "video",
+      "assigned": true,
+      "sourceType": "local",
+      "sourcePath": "C:\\Users\\84891\\cursor软件开发\\占仕伯公司官网\\占仕伯\\media\\videos\\微水泥施工.mp4",
+      "reason": "mapping-file",
+      "outputPath": "public\\videos\\generated\\construction-demo.mp4",
+      "outputUrl": "/videos/generated/construction-demo.mp4"
+    }
+  ],
+  "unassigned": [
+    {
+      "key": "homeHero",
+      "mediaType": "image",
+      "errorCode": "E_SLOT_UNASSIGNED",
+      "message": "no-local-candidate"
+    },
+    {
+      "key": "aboutBrand",
+      "mediaType": "image",
+      "errorCode": "E_SLOT_UNASSIGNED",
+      "message": "no-local-candidate"
+    },
+    {
+      "key": "productCenter",
+      "mediaType": "image",
+      "errorCode": "E_SLOT_UNASSIGNED",
+      "message": "no-local-candidate"
+    },
+    {
+      "key": "caseResidential",
+      "mediaType": "image",
+      "errorCode": "E_SLOT_UNASSIGNED",
+      "message": "no-local-candidate"
+    },
+    {
+      "key": "caseCommercial",
+      "mediaType": "image",
+      "errorCode": "E_SLOT_UNASSIGNED",
+      "message": "no-local-candidate"
+    },
+    {
+      "key": "constructionProcess",
+      "mediaType": "image",
+      "errorCode": "E_SLOT_UNASSIGNED",
+      "message": "no-local-candidate"
+    },
+    {
+      "key": "joinPartner",
+      "mediaType": "image",
+      "errorCode": "E_SLOT_UNASSIGNED",
+      "message": "no-local-candidate"
+    },
+    {
+      "key": "contactPage",
+      "mediaType": "image",
+      "errorCode": "E_SLOT_UNASSIGNED",
+      "message": "no-local-candidate"
+    }
+  ],
+  "resultSummary": {
+    "totalSlots": 11,
+    "assignedSlots": 3,
+    "localAssigned": 3,
+    "generatedAssigned": 0,
+    "missingSlots": 8
+  },
+  "nextAction": "Run without --dry-run to execute copy/generation and write manifests."
+}
