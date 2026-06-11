@@ -8,13 +8,15 @@
     "start": "node server.js",
     "dev": "node server.js",
     "generate:media": "tsx .cursor/skills/ai-media-generator/deploy.ts",
-    "deploy": "echo \"Deploy command placeholder\""
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev"
   },
   "dependencies": {
     "dotenv": "^16.6.1",
     "express": "^4.21.2"
   },
   "devDependencies": {
-    "tsx": "^4.20.6"
+    "tsx": "^4.20.6",
+    "wrangler": "^4.99.0"
   }
 }
